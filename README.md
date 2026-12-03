@@ -182,11 +182,13 @@ The following dataset files are available via Google Drive.
 Haplotype-resolved T2T-level genome assemblies from four Korean individuals (eight haplotypes in total) are publicly available as part of the Korean Pangenome Project (KPP).
 
 
-| Dataset | Description | Link |
-|---------|-------------|------|
-| **KPP T2T-level assemblies** | Haplotype-resolved genome assemblies from 4 individuals (8 haplotypes) | [Download](https://drive.google.com/file/d/1MprAsV_b3drdwpoMZB9FE9T-1YJUiOT9/view?usp=sharing) |
+| Dataset | Description | State | Link |
+|---------|-------------| ------| -----|
+| **KPP T2T-level assemblies** | Haplotype-resolved genome assemblies from 4 individuals (8 haplotypes) | Available upon approval | [Download](https://drive.google.com/file/d/1MprAsV_b3drdwpoMZB9FE9T-1YJUiOT9/view?usp=sharing) 
+| **KPP PAV variant calls** | PAV-derived SNVs, indels, and SVs in CHM13v2.0 and GRCh38 coordinates, excluding centromeric regions (VCF and index files) | Available | [Download](https://drive.google.com/drive/folders/17p0KCuiLOsd-GMizlcjs7hYGMNEkAfRp?usp=sharing) |
+|
 
-*Access to these datasets is currently restricted. Users can download the data after requesting and receiving access approval. The datasets are planned to be made publicly available via AWS in the future.
+(Access to these datasets is currently restricted. Users can download the data after requesting and receiving access approval. The datasets are planned to be made publicly available via AWS in the future.
 
 ---
 
