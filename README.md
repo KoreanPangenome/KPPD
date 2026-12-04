@@ -185,7 +185,7 @@ Haplotype-resolved T2T-level genome assemblies from four Korean individuals (eig
 
 | Dataset | Description | State | Link |
 |---------|-------------| ------| -----|
-| **KPP T2T-level assemblies** | Haplotype-resolved genome assemblies from 4 individuals (8 haplotypes) | Available upon approval | [Download](https://drive.google.com/file/d/1MprAsV_b3drdwpoMZB9FE9T-1YJUiOT9/view?usp=sharing)  |
+| **KPP T2T-level assemblies** | Haplotype-resolved genome assemblies from 4 individuals (8 haplotypes) | Available | [Download](https://drive.google.com/file/d/1MprAsV_b3drdwpoMZB9FE9T-1YJUiOT9/view?usp=sharing)  |
 | **KPP PAV variant calls** | PAV-derived SNVs, indels, and SVs in CHM13v2.0 and GRCh38 coordinates, excluding centromeric regions (VCF and index files) | Available | [Download](https://drive.google.com/drive/folders/17p0KCuiLOsd-GMizlcjs7hYGMNEkAfRp?usp=sharing) |
 
 
