@@ -7,6 +7,7 @@
 ## Update Log
 | Date | Version | Update |
 |------|---------|--------|
+| 2026-12-01 | Draft v1.0.2 | Added KPPD data, code, and the preprint citation. |
 | 2026-05-15 | Draft v1.0.1 | Added srWGS mapping and graph-based variant calling workflow using `vg haplotypes`, `vg giraffe`, `vg pack`, and `vg call`. |
 | 2025-12-09 | Draft v1.0.0 | Initial draft release of the KPPD pangenome graph, haplotype panel, VCF files, and checksum file. |
 
@@ -16,12 +17,13 @@
 
 ## Table of Contents
 
-1. [Overview](#1-overview)  
-2. [Analysis Workflow](#2-analysis-workflow)  
-3. [Data Downloads](#3-data-downloads)  
-4. [Mapping srWGS to the Pangenome Graph and Variant Calling](#4-mapping-srwgs-to-the-pangenome-graph-and-variant-calling)  
-5. [Citation](#5-citation)  
-6. [Contact](#6-contact)  
+1. [Overview](#1-overview)
+2. [Analysis Workflow](#2-analysis-workflow)
+3. [Data Downloads](#3-data-downloads)
+4. [Mapping srWGS to the Pangenome Graph and Variant Calling](#4-mapping-srwgs-to-the-pangenome-graph-and-variant-calling)
+5. [Code Availability](#5-code-availability)
+6. [Citation](#6-citation)
+7. [Contact](#7-contact)
 
 ---
 
@@ -710,17 +712,26 @@ done
 
 ---
 
-## 5. Citation
+## 5. Code Availability
 
-If you use KPPD in your research, please cite:
+The scripts used for additional analyses in the KPPD study are available in the following GitHub repositories.
 
-**Korean Precision Pangenome Draft (KPPD), National Institute of Health, Republic of Korea.**
-
-A preprint citation will be added after manuscript release.
+| Analysis | Description | Link |
+|----------|-------------|------|
+| **SD and telomere analyses** | Scripts for segmental duplication (SD) and telomere analyses | [GitHub](https://github.com/Jiseon623/KPPD) |
 
 ---
 
-## 6. Contact
+## 6. Citation
+
+If you use KPPD data, resources, or analysis workflows in your research, please cite the following preprint:
+
+Kim, J. et al. A draft Korean pangenome graph from 264 assemblies reveals intrapopulation structural variation and improves ancestry-matched variant analysis. Research Square (2026).
+
+- **Preprint:** [https://doi.org/10.21203/rs.3.rs-9949730/v1](https://doi.org/10.21203/rs.3.rs-9949730/v1)
+
+
+## 7. Contact
 
 For questions or collaboration inquiries:
 
